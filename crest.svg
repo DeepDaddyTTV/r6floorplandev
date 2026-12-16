@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 144 144" role="img" aria-label="R6 FloorPlan">
+  <defs>
+    <linearGradient id="charcoal" x1="30%" y1="0%" x2="65%" y2="100%">
+      <stop stop-color="#424449"/>
+      <stop offset=".56" stop-color="#292b2f"/>
+      <stop offset="1" stop-color="#191a1e"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="142" height="142" rx="33" fill="url(#charcoal)" stroke="#505257" stroke-width="1"/>
+  <g transform="translate(22,22)">
+    <path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/>
+    <path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/>
+  </g>
+</svg>
