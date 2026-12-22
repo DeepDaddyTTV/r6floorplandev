@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Selection &amp; layers · R6 FloorPlan Wiki</title>
+<meta name="description" content="Move a cluster of utility together, pick out a single marker in a crowded doorway or lock the parts of the setup your squad has agreed on. You’ll need host or editor access to make changes.">
+<meta name="theme-color" content="#202125">
+<meta property="og:title" content="Selection &amp; layers · R6 FloorPlan Wiki">
+<meta property="og:description" content="Move a cluster of utility together, pick out a single marker in a crowded doorway or lock the parts of the setup your squad has agreed on. You’ll need host or editor access to make changes.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/crest.svg">
+<link rel="preload" href="assets/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<script>try{if(localStorage.getItem("floorplan-wiki-theme")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<link rel="stylesheet" href="wiki.css">
+<script src="wiki.js" defer></script>
+</head>
+<body class="article">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="mastinner">
+<button id="menu" class="square" aria-label="Browse guides" aria-haspopup="dialog"><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></button>
+<a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a>
+<button id="search" aria-haspopup="dialog" aria-label="Search the wiki"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><span>Search the wiki</span><kbd>Ctrl K</kbd></button>
+<button id="theme" class="square" title="Switch theme" aria-label="Switch theme"><svg aria-hidden="true" class="ico sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg><svg aria-hidden="true" class="ico moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg></button>
+<a class="download" href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/latest" aria-label="Download FloorPlan"><svg aria-hidden="true" class="ico download-icon" viewBox="0 0 24 24"><path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg><span>Download</span></a>
+</div></header>
+<main id="main" class="layout purple">
+ <nav class="chapters" aria-label="All guides"><a href="./" class="all"><svg aria-hidden="true" class="ico book-open" viewBox="0 0 24 24"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>Wiki home</a><div class="blue"><h2><svg aria-hidden="true" class="ico compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+</svg>Get started</h2><a href="quickstart.html">Your first strategy</a><a href="install.html">Install &amp; update</a><a href="library.html">Strategy library</a><a href="help.html">Troubleshooting</a></div><div class="purple"><h2><svg aria-hidden="true" class="ico map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" />
+</svg>Map editor</h2><a href="maps.html">Maps &amp; overlays</a><a href="drawing.html">Drawing &amp; routes</a><a href="editing.html" aria-current="page">Selection &amp; layers</a><a href="workspace.html">Workspace &amp; controls</a></div><div class="red"><h2><svg aria-hidden="true" class="ico shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+</svg>Squad setup</h2><a href="squad.html">Operators &amp; lineups</a><a href="surfaces.html">Walls &amp; hatches</a><a href="gadgets.html">Gadgets &amp; utility</a><a href="attack.html">Attack planning</a></div><div class="mint"><h2><svg aria-hidden="true" class="ico users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg>Team play</h2><a href="sessions.html">Live sessions</a><a href="phases.html">Phases &amp; duties</a><a href="rehearsal.html">Practice &amp; present</a><a href="export.html">Export &amp; import</a></div></nav>
+ <article>
+ <div class="breadcrumb"><a href="./">Wiki</a><svg aria-hidden="true" class="ico chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" />
+</svg><span>Map editor</span></div>
+ <h1>Selection &amp; layers</h1><p>Move a cluster of utility together, pick out a single marker in a crowded doorway or lock the parts of the setup your squad has agreed on. You’ll need host or editor access to make changes.</p>
+
+
+ <details class="local"><summary>On this page <svg aria-hidden="true" class="ico chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" />
+</svg></summary><nav aria-label="Sections"><a href="#selection">Select one object or several</a><a href="#batch">Change a group in one step</a><a href="#copy-move">Copy or move between floors</a><a href="#overlap">Reach a marker under another one</a><a href="#layers">Organize Layers</a><a href="#locks">Protect finished work</a><a href="#history">Undo and check recent edits</a><a href="#clear">Clear a floor, phase or setup</a></nav></details>
+ <section><h2 id="selection">Select one object or several<a class="anchor" href="#selection" aria-label="Copy link to Select one object or several" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Choose <strong>Select and move</strong> with <kbd>V</kbd>. Click a marker to inspect it or drag to reposition it.</li>
+<li>Choose <strong>Marquee select</strong> with <kbd>M</kbd>. Drag a box around the visible markers and drawings you want on this floor. Include the center of each marker.</li>
+<li>Hold <kbd>Shift</kbd> and click to add or remove an object. Hold <kbd>Shift</kbd> and drag another box to add a second area.</li>
+<li>Drag an unlocked member of the selection to move the group together. Locked items stay put. Choose <strong>Done</strong> or press <kbd>Esc</kbd> to clear the selection.</li>
+</ol>
+<aside><svg aria-hidden="true" class="ico lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg><div>If a group snaps back, check for gadgets that need a wall or opening. All of them need a compatible destination. Move those separately or leave them out of the selection.</div></aside></section>
+<section><h2 id="batch">Change a group in one step<a class="anchor" href="#batch" aria-label="Copy link to Change a group in one step" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Choose <strong>Edit selection</strong> on the selection bar. Pick a common color, show or hide operator cones and gadget coverage, or enter a shape opacity between 5% and 100%. Only applicable settings appear. Leave a setting on <strong>Keep</strong> to preserve differences, then choose <strong>Apply changes</strong>.</p>
+<p>For example, box-select a group of defenders and set only Vision cones to Hide. The operator colors stay intact. The group edit takes one Undo to reverse. <strong>Delete</strong> removes unlocked placements in the selection. The squad lineup stays intact.</p></section>
+<section><h2 id="copy-move">Copy or move between floors<a class="anchor" href="#copy-move" aria-label="Copy link to Copy or move between floors" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ul>
+<li><strong>Copy</strong> an eligible gadget, drawing or note, or select several together. On the same floor or another floor of this setup, choose <strong>Paste</strong>. Keyboard shortcuts are <kbd>Ctrl</kbd> + <kbd>C</kbd> and <kbd>Ctrl</kbd> + <kbd>V</kbd>, or <kbd>⌘</kbd> on Mac. The copies are selected so you can reposition them.</li>
+<li><strong>Move to 1F</strong> and similar buttons move a selection one floor up or down and take you there. Use Move for an operator or plant marker. Neither can be duplicated with Copy.</li>
+<li>Unlock every selected object before copying or moving. Unlink a cross-floor route before transferring its operator. Include any utility you want to move with them in the selection.</li>
+</ul>
+<p>Pasting uses remaining utility across the setup. If you change strategy, site, side or lineup, copy again in the matching setup. A mounted gadget may need a compatible surface at the same position on the destination floor. If the transfer fails, the original stays in place and you can place the gadget manually.</p></section>
+<section><h2 id="overlap">Reach a marker under another one<a class="anchor" href="#overlap" aria-label="Copy link to Reach a marker under another one" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Click the stack and choose <strong>Next</strong> beside the overlap count. Hold <kbd>Shift</kbd> while clicking Next to go backward. You can also use <kbd>[</kbd> and <kbd>]</kbd> or <kbd>Alt</kbd>-click the stack to cycle through it. Cycling keeps the drawing order intact.</p></section>
+<section><h2 id="layers">Organize Layers<a class="anchor" href="#layers" aria-label="Copy link to Organize Layers" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><h3>Find and show individual objects</h3>
+<p>Open <strong>Layers</strong> → <strong>Objects</strong> for the current floor. Expand an operator to find their utility, or look under Unassigned utility, Annotations, Reinforcements, Barricades, Other site edits and Default cameras.</p>
+<ul>
+<li>Choose an object row to reveal it on the map. Choose <strong>Properties</strong> to edit a marker. Selecting on the map with Layers open also highlights the matching row. Select a camera row to center the view there.</li>
+<li>Use the eye beside a row or group to change your view. If you hide one gadget, hide its group and then show the group again, that gadget stays hidden.</li>
+<li>Use <strong>Bring forward</strong> or <strong>Send backward</strong> to move the selected object one step. <strong>Bring to front</strong> and <strong>Send to back</strong> move it all the way. This order is part of the setup. Choose <strong>Use category order</strong> to remove the custom stacking.</li>
+</ul>
+<h3>Change the order of whole categories</h3>
+<p>Under <strong>Layers · front to back</strong>, drag a row by its grip or use its arrows. Higher rows draw in front. For example, move Callouts above Vision cones so room names are easier to read. Use the eye to hide a category locally. The <strong>Openings</strong> section below summarizes doorway and window markings for the floor.</p><figure class="portrait">
+<a class="shot" href="shots/layers.png" aria-label="Enlarge screenshot. Expand an operator in Layers to see their individual placements."><img src="shots/layers.png" width="483" height="1193" loading="lazy" alt="Expand an operator in Layers to see their individual placements."><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></a>
+<figcaption>Expand an operator in Layers to see their individual placements.</figcaption></figure></section>
+<section><h2 id="locks">Protect finished work<a class="anchor" href="#locks" aria-label="Copy link to Protect finished work" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Choose <strong>Lock object</strong> on a placement or <strong>Lock surface</strong> on a marked surface. Use <strong>Lock</strong> for a selection, or use a padlock in Layers for a row or group. A lock protects the setup during shared editing. Hiding an object only changes your view.</p>
+<p>Unlock an item before editing or removing it. If you can’t replace a squad member, look for locked operator placements or equipment across that setup’s floors and phases.</p></section>
+<section><h2 id="history">Undo and check recent edits<a class="anchor" href="#history" aria-label="Copy link to Undo and check recent edits" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Use the curved arrows for Undo and Redo. FloorPlan keeps up to 60 local undo steps. Making another edit clears Redo. Opening another strategy or receiving someone else’s board changes can reset the available steps.</p>
+<p>Open <strong>Edit history</strong> with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Z</kbd> or <kbd>⌘</kbd> + <kbd>Option</kbd> + <kbd>Z</kbd>. The newest entries appear first with author and time. The host sees everyone’s edits in their colors. Editors see their own. To restore an older saved setup, use <strong>Version history</strong> in the strategy library.</p></section>
+<section><h2 id="clear">Clear a floor, phase or setup<a class="anchor" href="#clear" aria-label="Copy link to Clear a floor, phase or setup" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Use <strong>Eraser</strong> with <kbd>E</kbd> for a single surface edit or placement. For a larger reset, choose <strong>Clear all</strong> and read the selected scope before confirming.</p>
+<ul>
+<li><strong>This floor</strong> affects only the current floor in this phase. It also clears unlocked cross-floor links arriving here.</li>
+<li><strong>All floors in this phase</strong> keeps the other phases.</li>
+<li>With multiple phases, <strong>This setup</strong>, <strong>Current side</strong> or <strong>Entire plan</strong> clears all floors and phases for the active setup. Other sites and the opposite side stay intact.</li>
+</ul>
+<p>Clearing removes unlocked placements, drawings, notes, highlights and surface edits. It preserves your squad, locked items and phase names. If you picked the wrong scope, use <strong>Undo</strong> right away.</p></section>
+
+ <nav class="pager" aria-label="Change guide"><a class="back" href="drawing.html"><svg aria-hidden="true" class="ico arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg><span><small>Previous</small>Drawing &amp; routes</span></a><a class="next" href="workspace.html"><span><small>Next</small>Workspace &amp; controls</span><svg aria-hidden="true" class="ico arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a></nav>
+ </article>
+ <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#selection">Select one object or several</a><a href="#batch">Change a group in one step</a><a href="#copy-move">Copy or move between floors</a><a href="#overlap">Reach a marker under another one</a><a href="#layers">Organize Layers</a><a href="#locks">Protect finished work</a><a href="#history">Undo and check recent edits</a><a href="#clear">Clear a floor, phase or setup</a><a class="top" href="#main"><svg aria-hidden="true" class="ico arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</svg> Back to top</a></nav>
+</main>
+<footer><div>
+<span>R6 FloorPlan <b>·</b> Wiki for <a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/tag/v0.0.40">v0.0.40</a></span>
+<nav aria-label="Resources"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases">Release notes <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="https://github.com/DeepDaddyTTV/r6floorplandev">GitHub <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="assets/credits.txt">Credits</a></nav>
+<small>© 2026 DeepDaddyTTV. <a href="https://github.com/DeepDaddyTTV/r6floorplandev/blob/main/LICENSE">All rights reserved.</a> Independent community project. Rainbow Six Siege and related artwork belong to Ubisoft and their respective owners.</small>
+</div></footer>
+<dialog id="drawer" aria-label="Browse guides"><div class="dialogtop"><a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a><button class="square close" aria-label="Close guides"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div id="drawer-links"></div></dialog>
+<dialog id="finder" aria-label="Search the wiki">
+<div class="dialogtop"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><input type="search" id="query" placeholder="Search guides and controls" aria-label="Search guides and controls" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="square close" aria-label="Close search"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+<p id="result-label" role="status"></p><div id="results"></div>
+</dialog>
+<dialog id="photo" aria-label="Screenshot preview"><div class="dialogtop"><p></p><button class="square enlarge" aria-label="Toggle image zoom"><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg><svg aria-hidden="true" class="ico zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></button><button class="square close" aria-label="Close preview"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div class="pan"><img alt=""></div></dialog>
+<div role="status" id="status"></div></body></html>

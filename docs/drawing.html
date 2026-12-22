@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drawing &amp; routes · R6 FloorPlan Wiki</title>
+<meta name="description" content="Use an operator’s cone to show where to look and a movement arrow to show where to go. Add a note for the timing, or shade a room to show which part of the map your team needs to control.">
+<meta name="theme-color" content="#202125">
+<meta property="og:title" content="Drawing &amp; routes · R6 FloorPlan Wiki">
+<meta property="og:description" content="Use an operator’s cone to show where to look and a movement arrow to show where to go. Add a note for the timing, or shade a room to show which part of the map your team needs to control.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/crest.svg">
+<link rel="preload" href="assets/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<script>try{if(localStorage.getItem("floorplan-wiki-theme")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<link rel="stylesheet" href="wiki.css">
+<script src="wiki.js" defer></script>
+</head>
+<body class="article">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="mastinner">
+<button id="menu" class="square" aria-label="Browse guides" aria-haspopup="dialog"><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></button>
+<a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a>
+<button id="search" aria-haspopup="dialog" aria-label="Search the wiki"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><span>Search the wiki</span><kbd>Ctrl K</kbd></button>
+<button id="theme" class="square" title="Switch theme" aria-label="Switch theme"><svg aria-hidden="true" class="ico sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg><svg aria-hidden="true" class="ico moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg></button>
+<a class="download" href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/latest" aria-label="Download FloorPlan"><svg aria-hidden="true" class="ico download-icon" viewBox="0 0 24 24"><path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg><span>Download</span></a>
+</div></header>
+<main id="main" class="layout purple">
+ <nav class="chapters" aria-label="All guides"><a href="./" class="all"><svg aria-hidden="true" class="ico book-open" viewBox="0 0 24 24"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>Wiki home</a><div class="blue"><h2><svg aria-hidden="true" class="ico compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+</svg>Get started</h2><a href="quickstart.html">Your first strategy</a><a href="install.html">Install &amp; update</a><a href="library.html">Strategy library</a><a href="help.html">Troubleshooting</a></div><div class="purple"><h2><svg aria-hidden="true" class="ico map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" />
+</svg>Map editor</h2><a href="maps.html">Maps &amp; overlays</a><a href="drawing.html" aria-current="page">Drawing &amp; routes</a><a href="editing.html">Selection &amp; layers</a><a href="workspace.html">Workspace &amp; controls</a></div><div class="red"><h2><svg aria-hidden="true" class="ico shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+</svg>Squad setup</h2><a href="squad.html">Operators &amp; lineups</a><a href="surfaces.html">Walls &amp; hatches</a><a href="gadgets.html">Gadgets &amp; utility</a><a href="attack.html">Attack planning</a></div><div class="mint"><h2><svg aria-hidden="true" class="ico users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg>Team play</h2><a href="sessions.html">Live sessions</a><a href="phases.html">Phases &amp; duties</a><a href="rehearsal.html">Practice &amp; present</a><a href="export.html">Export &amp; import</a></div></nav>
+ <article>
+ <div class="breadcrumb"><a href="./">Wiki</a><svg aria-hidden="true" class="ico chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" />
+</svg><span>Map editor</span></div>
+ <h1>Drawing &amp; routes</h1><p>Use an operator’s cone to show where to look and a movement arrow to show where to go. Add a note for the timing, or shade a room to show which part of the map your team needs to control.</p>
+
+
+ <details class="local"><summary>On this page <svg aria-hidden="true" class="ico chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" />
+</svg></summary><nav aria-label="Sections"><a href="#cones">Aim a vision cone</a><a href="#routes">Draw a route with turns</a><a href="#connect-floors">Continue upstairs or through a hatch</a><a href="#annotations">Draw and pin notes</a><a href="#highlights">Highlight a room</a><a href="#ruler">Measure a straight-line distance</a></nav></details>
+ <section><h2 id="cones">Aim a vision cone<a class="anchor" href="#cones" aria-label="Copy link to Aim a vision cone" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Place an operator. A cone appears in their color. Select the operator and choose <strong>Cone</strong> or press <kbd>C</kbd> to adjust it.</li>
+<li>Drag the round tip to aim and change length. Drag either side diamond to narrow or widen the angle.</li>
+<li>In the Squad panel, use <strong>Spread</strong> and <strong>Length</strong> for finer control. Enter a value beside a slider and press <kbd>Enter</kbd> to apply it. Spread ranges from 15° to 170°. Length uses drawing units.</li>
+</ol>
+<p>Use the eye beside the operator or the <strong>Vision cone</strong> switch to hide a cone and keep its settings. To hide every cone on your screen, turn off <strong>Vision cones</strong> in Layers. A cone shows the intended angle. Check the actual sight line around walls and cover in the game.</p><figure class="wide">
+<a class="shot" href="shots/operator.png" aria-label="Enlarge screenshot. Select the operator to edit the cone, hide it or add a movement arrow."><img src="shots/operator.png" width="380" height="62" loading="lazy" alt="Select the operator to edit the cone, hide it or add a movement arrow."><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></a>
+<figcaption>Select the operator to edit the cone, hide it or add a movement arrow.</figcaption></figure></section>
+<section><h2 id="routes">Draw a route with turns<a class="anchor" href="#routes" aria-label="Copy link to Draw a route with turns" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Select a placed operator and choose <strong>Move arrow</strong> or press <kbd>A</kbd>. Drag the round tip to the first turn. The diamond bends this first segment.</li>
+<li>Choose <strong>Extend route</strong>. Click each turn, then tap the endpoint, press <kbd>Enter</kbd> or choose <strong>Finish route</strong>.</li>
+<li>Select the arrow again to drag individual turns. Use <strong>Remove last segment</strong> to shorten the route. Set <strong>Width</strong>, <strong>Bend</strong> and <strong>Dashed</strong> or <strong>Solid</strong> in its controls.</li>
+</ol>
+<p>Moving the operator moves the route on that floor. Use <strong>Overlays</strong> → <strong>Movement arrows</strong> to hide an operator’s route temporarily. The trash button removes the route, including any cross-floor continuation.</p></section>
+<section><h2 id="connect-floors">Continue upstairs or through a hatch<a class="anchor" href="#connect-floors" aria-label="Copy link to Continue upstairs or through a hatch" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>You can add one connection to an adjacent floor for each placed operator. You choose both ends, so you can match the landings even when a staircase turns.</p>
+<ol>
+<li>Select the movement arrow and choose <strong>Connect floors</strong>. Choose <strong>Stairs</strong> or <strong>Hatch</strong>, select a destination above or below and press <strong>Choose starting point</strong>.</li>
+<li>Click the departure point or choose <strong>Use arrow tip</strong>. FloorPlan switches to the destination floor.</li>
+<li>Place the matching arrival point, then tap to add any further turns. Use <strong>Undo turn</strong> to step back. With no turns left, <strong>Move arrival</strong> lets you place the landing again.</li>
+<li>Choose <strong>Done</strong>. Use Select and click either endpoint label to jump to the other floor. From the original arrow, choose <strong>Edit path</strong> to adjust the continuation or <strong>Unlink</strong> to remove the connection.</li>
+</ol>
+<aside><svg aria-hidden="true" class="ico lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg><div>The operator stays on the starting floor. A connection shows the intended movement without creating a second operator. To show their position after they arrive, duplicate the phase and move the operator in the new phase after unlinking.</div></aside></section>
+<section><h2 id="annotations">Draw and pin notes<a class="anchor" href="#annotations" aria-label="Copy link to Draw and pin notes" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ul>
+<li><strong>Freehand drawing</strong> (<kbd>B</kbd>) — Drag to sketch a line. Switch back to Select to move the stroke. Pen and shape marks use the Drawings layer.</li>
+<li><strong>Draw shapes</strong> (<kbd>S</kbd>) — Choose an arrow, circle or square, set the color and opacity, then drag across the board. Select a shape to change its style or drag its diamond to resize it. A shape arrow stays where you draw it, independently of operators.</li>
+<li><strong>Place note</strong> (<kbd>N</kbd>) — Click a location, enter up to 80 characters and choose <strong>Pin note</strong>. Drag the text with Select. For example, pin “Wait for the drone call” at a doorway.</li>
+<li><strong>Add note</strong> — Select an unlocked placement or a surface you’ve marked. Enter up to 280 characters and choose <strong>Save note</strong>. These details appear when you inspect the object. Use <strong>Edit note</strong> and save an empty field to remove them.</li>
+</ul></section>
+<section><h2 id="highlights">Highlight a room<a class="anchor" href="#highlights" aria-label="Copy link to Highlight a room" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Open <strong>Overlays</strong> → <strong>Highlight a room</strong>. Use a rectangle for a simple room or trace a polygon around an irregular area, such as a hallway and its adjoining cubby.</p>
+<ol>
+<li>Choose <strong>Rectangle</strong> and drag between opposite corners, or choose <strong>Polygon</strong> and click each corner in order. A polygon needs 3 to 48 corners with no crossing edges.</li>
+<li>For a polygon, use <strong>Undo point</strong> or <kbd>Backspace</kbd> to correct a corner. Click the starting point, choose <strong>Finish polygon</strong> or press <kbd>Enter</kbd> to close the area.</li>
+<li>Name it, choose a color and set fill opacity between 5% and 80%. Use <strong>Save highlight</strong> to add it to this floor and phase.</li>
+</ol>
+<p>Select a name in the list to center the map on it. Use its pencil to edit or redraw it, the padlock to protect it and the trash button to remove it. <strong>Clear highlights</strong> removes unlocked highlights on this floor in this phase. You can save up to 32 here. Highlights leave the site boundaries unchanged.</p></section>
+<section><h2 id="ruler">Measure a straight-line distance<a class="anchor" href="#ruler" aria-label="Copy link to Measure a straight-line distance" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Choose <strong>Measure distance</strong> or press <kbd>R</kbd>. For the first measurement, you’ll need two known in-game distances on this floor. Long, clearly identifiable stretches running in different directions work best.</p>
+<ol>
+<li>Click both ends of the first known stretch, enter its length in metres and choose <strong>Use distance</strong>.</li>
+<li>Repeat in a different direction, ideally at a right angle. The lines must differ by at least 30° and their scales must agree within 2%. If they disagree, check the endpoints and distances. Use <strong>Start over</strong> to replace both references.</li>
+<li>Once the scale is accepted, choose any two points to see an approximate distance in metres. Select another starting point to measure again. <strong>Move</strong> shifts the ruler panel out of the way. <strong>Done</strong> closes it.</li>
+</ol>
+<p>Measurements are personal and stay out of exported images. A saved scale applies to that map revision, floor and style on your device. Use <strong>Recalibrate</strong> to replace it or <strong>Keep saved scale</strong> to cancel. The 2% check compares your two references. Actual distances can still differ.</p></section>
+
+ <nav class="pager" aria-label="Change guide"><a class="back" href="maps.html"><svg aria-hidden="true" class="ico arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg><span><small>Previous</small>Maps &amp; overlays</span></a><a class="next" href="editing.html"><span><small>Next</small>Selection &amp; layers</span><svg aria-hidden="true" class="ico arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a></nav>
+ </article>
+ <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#cones">Aim a vision cone</a><a href="#routes">Draw a route with turns</a><a href="#connect-floors">Continue upstairs or through a hatch</a><a href="#annotations">Draw and pin notes</a><a href="#highlights">Highlight a room</a><a href="#ruler">Measure a straight-line distance</a><a class="top" href="#main"><svg aria-hidden="true" class="ico arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</svg> Back to top</a></nav>
+</main>
+<footer><div>
+<span>R6 FloorPlan <b>·</b> Wiki for <a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/tag/v0.0.40">v0.0.40</a></span>
+<nav aria-label="Resources"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases">Release notes <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="https://github.com/DeepDaddyTTV/r6floorplandev">GitHub <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="assets/credits.txt">Credits</a></nav>
+<small>© 2026 DeepDaddyTTV. <a href="https://github.com/DeepDaddyTTV/r6floorplandev/blob/main/LICENSE">All rights reserved.</a> Independent community project. Rainbow Six Siege and related artwork belong to Ubisoft and their respective owners.</small>
+</div></footer>
+<dialog id="drawer" aria-label="Browse guides"><div class="dialogtop"><a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a><button class="square close" aria-label="Close guides"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div id="drawer-links"></div></dialog>
+<dialog id="finder" aria-label="Search the wiki">
+<div class="dialogtop"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><input type="search" id="query" placeholder="Search guides and controls" aria-label="Search guides and controls" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="square close" aria-label="Close search"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+<p id="result-label" role="status"></p><div id="results"></div>
+</dialog>
+<dialog id="photo" aria-label="Screenshot preview"><div class="dialogtop"><p></p><button class="square enlarge" aria-label="Toggle image zoom"><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg><svg aria-hidden="true" class="ico zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></button><button class="square close" aria-label="Close preview"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div class="pan"><img alt=""></div></dialog>
+<div role="status" id="status"></div></body></html>

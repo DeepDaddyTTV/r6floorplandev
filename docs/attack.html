@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Attack planning · R6 FloorPlan Wiki</title>
+<meta name="description" content="Build an attack your team can rehearse, from the first drone to the final plant. Select a bomb site, open Squad and choose Attackers You can return to the defender setup for that site at any time.">
+<meta name="theme-color" content="#202125">
+<meta property="og:title" content="Attack planning · R6 FloorPlan Wiki">
+<meta property="og:description" content="Build an attack your team can rehearse, from the first drone to the final plant. Select a bomb site, open Squad and choose Attackers You can return to the defender setup for that site at any time.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/crest.svg">
+<link rel="preload" href="assets/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<script>try{if(localStorage.getItem("floorplan-wiki-theme")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<link rel="stylesheet" href="wiki.css">
+<script src="wiki.js" defer></script>
+</head>
+<body class="article">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="mastinner">
+<button id="menu" class="square" aria-label="Browse guides" aria-haspopup="dialog"><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></button>
+<a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a>
+<button id="search" aria-haspopup="dialog" aria-label="Search the wiki"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><span>Search the wiki</span><kbd>Ctrl K</kbd></button>
+<button id="theme" class="square" title="Switch theme" aria-label="Switch theme"><svg aria-hidden="true" class="ico sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg><svg aria-hidden="true" class="ico moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg></button>
+<a class="download" href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/latest" aria-label="Download FloorPlan"><svg aria-hidden="true" class="ico download-icon" viewBox="0 0 24 24"><path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg><span>Download</span></a>
+</div></header>
+<main id="main" class="layout red">
+ <nav class="chapters" aria-label="All guides"><a href="./" class="all"><svg aria-hidden="true" class="ico book-open" viewBox="0 0 24 24"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>Wiki home</a><div class="blue"><h2><svg aria-hidden="true" class="ico compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+</svg>Get started</h2><a href="quickstart.html">Your first strategy</a><a href="install.html">Install &amp; update</a><a href="library.html">Strategy library</a><a href="help.html">Troubleshooting</a></div><div class="purple"><h2><svg aria-hidden="true" class="ico map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" />
+</svg>Map editor</h2><a href="maps.html">Maps &amp; overlays</a><a href="drawing.html">Drawing &amp; routes</a><a href="editing.html">Selection &amp; layers</a><a href="workspace.html">Workspace &amp; controls</a></div><div class="red"><h2><svg aria-hidden="true" class="ico shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+</svg>Squad setup</h2><a href="squad.html">Operators &amp; lineups</a><a href="surfaces.html">Walls &amp; hatches</a><a href="gadgets.html">Gadgets &amp; utility</a><a href="attack.html" aria-current="page">Attack planning</a></div><div class="mint"><h2><svg aria-hidden="true" class="ico users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg>Team play</h2><a href="sessions.html">Live sessions</a><a href="phases.html">Phases &amp; duties</a><a href="rehearsal.html">Practice &amp; present</a><a href="export.html">Export &amp; import</a></div></nav>
+ <article>
+ <div class="breadcrumb"><a href="./">Wiki</a><svg aria-hidden="true" class="ico chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" />
+</svg><span>Squad setup</span></div>
+ <h1>Attack planning</h1><p>Build an attack your team can rehearse, from the first drone to the final plant. Select a bomb site, open <strong>Squad</strong> and choose <strong>Attackers</strong>. You can return to the defender setup for that site at any time.</p>
+
+
+ <details class="local"><summary>On this page <svg aria-hidden="true" class="ico chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" />
+</svg></summary><nav aria-label="Sections"><a href="#spawns">Give each player a starting point</a><a href="#defuser">Choose a carrier and mark the plant</a><a href="#drones">Plan drone positions</a><a href="#breach-tools">Plan a breach</a><a href="#cover-tools">Cover the push</a><a href="#attack-example">Try a Clubhouse walkthrough</a></nav></details>
+ <section><h2 id="spawns">Give each player a starting point<a class="anchor" href="#spawns" aria-label="Copy link to Give each player a starting point" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Fill the attacker slots. On each player’s card, open <strong>Select spawn</strong> and pick a suggested location.</li>
+<li>For a team callout, choose <strong>Custom spawn…</strong>, enter a name such as “Garage side” and select <strong>Assign spawn</strong>. The name becomes available to the other attackers in that lineup.</li>
+<li>Use <strong>Clear spawn</strong> to remove the choice. To show a precise starting position, place the operator’s badge on the board separately.</li>
+</ol></section>
+<section><h2 id="defuser">Choose a carrier and mark the plant<a class="anchor" href="#defuser" aria-label="Copy link to Choose a carrier and mark the plant" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Select <strong>Defuser</strong> on one attacker’s card. The squad shows who has it, and the operator’s shelf card gains a carrier badge. Choose another attacker to hand it off, or select the current carrier again to clear the assignment.</p>
+<ol>
+<li>Switch to the intended floor. Open <strong>Overlays</strong> and turn on <strong>Bomb sites</strong> and <strong>Site boundaries</strong> for reference. The dotted outlines estimate room edges, so verify tight plant spots in practice.</li>
+<li>Choose <strong>Mark plant</strong> in the squad panel and tap the intended spot. Focus on the carrier to see <strong>Plant defuser</strong> in their task list.</li>
+<li>For a different spot, choose <strong>Move plant</strong> and tap again. To move it between floors, switch to the destination floor first. Select the marker and use <strong>Remove gadget</strong> to clear it.</li>
+</ol>
+<aside><svg aria-hidden="true" class="ico lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg><div>Spawn and carrier choices apply across the lineup’s phases. Each phase has its own plant location across all floors. Changing or removing the carrier leaves the spot in place. Duplicate a phase to keep a second plant option.</div></aside><figure class="portrait">
+<a class="shot" href="shots/attack.png" aria-label="Enlarge screenshot. Ace has the defuser and spawns at Main Gate. The planned plant is on 2F."><img src="shots/attack.png" width="483" height="1193" loading="lazy" alt="Ace has the defuser and spawns at Main Gate. The planned plant is on 2F."><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></a>
+<figcaption>Ace has the defuser and spawns at Main Gate. The planned plant is on 2F.</figcaption></figure></section>
+<section><h2 id="drones">Plan drone positions<a class="anchor" href="#drones" aria-label="Copy link to Plan drone positions" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Use the drone icon on an attacker’s card to place a drone in their color. Each attacker gets two standard drones per phase, shared across floors. A full squad has ten. Check <strong>Standard drones</strong> for the team total. Special drones use their own operator ability counts.</p>
+<p>If you choose <strong>Drone</strong> from the general shelf, FloorPlan uses the selected attacker when possible, then the first teammate with a drone left. Remove an individual drone to put it back in stock. Removing someone from the squad also removes their drones.</p></section>
+<section><h2 id="breach-tools">Plan a breach<a class="anchor" href="#breach-tools" aria-label="Copy link to Plan a breach" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ul>
+<li><strong>Thermite.</strong> Drop an Exothermic Charge on a highlighted wall or hatch. For a hatch above you, switch to the floor it sits on first.</li>
+<li><strong>Ace.</strong> Select a S.E.L.M.A. marker and enable <strong>Partial breach</strong> for a single opening. Switch it off to show a full breach.</li>
+<li><strong>Hibana.</strong> Choose <strong>2</strong>, <strong>4</strong> or <strong>6</strong> pellets for each X-Kairos shot. Select an existing shot to change the pattern. With the default 18 pellets, two six-pellet shots and one four-pellet shot leave two.</li>
+<li><strong>Ram.</strong> Place a BU-GI and drag the diamond to set the direction and length of its projected path. Compare it with <strong>Destructible floors</strong> before deciding where to start.</li>
+</ul>
+<p>These markers tell the squad which gadget to use. To show the opening itself in a later phase, select the wall there and mark <strong>Partial breach</strong> or <strong>Full breach</strong>.</p></section>
+<section><h2 id="cover-tools">Cover the push<a class="anchor" href="#cover-tools" aria-label="Copy link to Cover the push" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ul>
+<li><strong>Sens.</strong> Place the R.O.U. Projector, then tap each turn to trace the green screen. Use <strong>Finish screen</strong> or press <kbd>Enter</kbd>. Drag a diamond to adjust a turn. Choose <strong>Draw screen</strong> to continue or <strong>Remove last turn</strong> to shorten it.</li>
+<li><strong>Osa.</strong> Place a Talon-8 shield freely and rotate it, or drag it onto a door or window to snap it into the frame. Drag it away to rotate freely again.</li>
+<li><strong>Rauora.</strong> Aim the D.O.M. Panel Launcher at a highlighted doorway. The panel spans the opening.</li>
+<li><strong>Capitão.</strong> Pick a <strong>Smoke</strong> or <strong>Fire</strong> bolt. A new squad starts with two of each by default.</li>
+<li><strong>Zofia.</strong> Choose <strong>Impact</strong> or <strong>Concussion</strong> grenades. The default is three of each.</li>
+<li><strong>Gridlock.</strong> Place Trax Stingers on a possible flank. Enable <strong>Trax spread</strong> and adjust the radius to sketch the area you want covered.</li>
+</ul>
+<p>Capitão and Zofia track each ammunition type separately. Select a marker to change the shot, or edit the limits on the operator card. Choose a specific type before placing so you spend the ammunition you intended.</p></section>
+<section><h2 id="attack-example">Try a Clubhouse walkthrough<a class="anchor" href="#attack-example" aria-label="Copy link to Try a Clubhouse walkthrough" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Choose <strong>2F · CCTV Room / Cash Room</strong>. Give Thermite the defuser and assign a spawn. Place a drone in Garage on 1F, then return to 2F to mark the breach. Duplicate the phase for the push, draw a screen with Sens and mark the plant. Focus on Thermite to check that the charge and plant both appear in the checklist.</p></section>
+
+ <nav class="pager" aria-label="Change guide"><a class="back" href="gadgets.html"><svg aria-hidden="true" class="ico arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg><span><small>Previous</small>Gadgets &amp; utility</span></a><a class="next" href="sessions.html"><span><small>Next</small>Live sessions</span><svg aria-hidden="true" class="ico arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a></nav>
+ </article>
+ <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#spawns">Give each player a starting point</a><a href="#defuser">Choose a carrier and mark the plant</a><a href="#drones">Plan drone positions</a><a href="#breach-tools">Plan a breach</a><a href="#cover-tools">Cover the push</a><a href="#attack-example">Try a Clubhouse walkthrough</a><a class="top" href="#main"><svg aria-hidden="true" class="ico arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</svg> Back to top</a></nav>
+</main>
+<footer><div>
+<span>R6 FloorPlan <b>·</b> Wiki for <a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/tag/v0.0.40">v0.0.40</a></span>
+<nav aria-label="Resources"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases">Release notes <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="https://github.com/DeepDaddyTTV/r6floorplandev">GitHub <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="assets/credits.txt">Credits</a></nav>
+<small>© 2026 DeepDaddyTTV. <a href="https://github.com/DeepDaddyTTV/r6floorplandev/blob/main/LICENSE">All rights reserved.</a> Independent community project. Rainbow Six Siege and related artwork belong to Ubisoft and their respective owners.</small>
+</div></footer>
+<dialog id="drawer" aria-label="Browse guides"><div class="dialogtop"><a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a><button class="square close" aria-label="Close guides"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div id="drawer-links"></div></dialog>
+<dialog id="finder" aria-label="Search the wiki">
+<div class="dialogtop"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><input type="search" id="query" placeholder="Search guides and controls" aria-label="Search guides and controls" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="square close" aria-label="Close search"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+<p id="result-label" role="status"></p><div id="results"></div>
+</dialog>
+<dialog id="photo" aria-label="Screenshot preview"><div class="dialogtop"><p></p><button class="square enlarge" aria-label="Toggle image zoom"><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg><svg aria-hidden="true" class="ico zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></button><button class="square close" aria-label="Close preview"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div class="pan"><img alt=""></div></dialog>
+<div role="status" id="status"></div></body></html>

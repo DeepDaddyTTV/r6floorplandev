@@ -6,6 +6,8 @@
 
 <p align="center"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/latest"><b>Download for Windows or Mac</b></a></p>
 
+<p align="center"><a href="https://deepdaddyttv.github.io/r6floorplandev/"><b>Player wiki</b></a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/quickstart.html">Your first strategy</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/sessions.html#join">Join a session</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/workspace.html#shortcuts">Keyboard shortcuts</a></p>
+
 ## Plan a round together
 
 Choose a map, a side and a site. Place operators and their utility, draw routes and sight lines, and switch floors to check what’s above or below. Create phases to show how the setup changes through a round.
@@ -18,7 +20,8 @@ Choose a map, a side and a site. Place operators and their utility, draw routes 
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| Windows x64 | Setup EXE | Run the installer. Microsoft Edge WebView2 is required. |
+| Windows x64 | Online Setup EXE | Downloads the app during installation. Windows builds require Microsoft Edge WebView2. |
+| Windows x64 | Setup EXE | Includes the full app for offline installation. |
 | Windows portable | Portable ZIP | Extract the whole folder and launch R6 FloorPlan. Update manually. |
 | Apple Silicon | Mac ZIP | Extract R6 FloorPlan and move it to Applications. |
 

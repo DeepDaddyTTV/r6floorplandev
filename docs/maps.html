@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maps &amp; overlays · R6 FloorPlan Wiki</title>
+<meta name="description" content="Use one strategy to cover multiple sites on the same map. The floor buttons change your viewpoint. The site menu changes which setup you’re planning.">
+<meta name="theme-color" content="#202125">
+<meta property="og:title" content="Maps &amp; overlays · R6 FloorPlan Wiki">
+<meta property="og:description" content="Use one strategy to cover multiple sites on the same map. The floor buttons change your viewpoint. The site menu changes which setup you’re planning.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/crest.svg">
+<link rel="preload" href="assets/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<script>try{if(localStorage.getItem("floorplan-wiki-theme")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<link rel="stylesheet" href="wiki.css">
+<script src="wiki.js" defer></script>
+</head>
+<body class="article">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="mastinner">
+<button id="menu" class="square" aria-label="Browse guides" aria-haspopup="dialog"><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></button>
+<a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a>
+<button id="search" aria-haspopup="dialog" aria-label="Search the wiki"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><span>Search the wiki</span><kbd>Ctrl K</kbd></button>
+<button id="theme" class="square" title="Switch theme" aria-label="Switch theme"><svg aria-hidden="true" class="ico sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg><svg aria-hidden="true" class="ico moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg></button>
+<a class="download" href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/latest" aria-label="Download FloorPlan"><svg aria-hidden="true" class="ico download-icon" viewBox="0 0 24 24"><path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg><span>Download</span></a>
+</div></header>
+<main id="main" class="layout purple">
+ <nav class="chapters" aria-label="All guides"><a href="./" class="all"><svg aria-hidden="true" class="ico book-open" viewBox="0 0 24 24"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>Wiki home</a><div class="blue"><h2><svg aria-hidden="true" class="ico compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+</svg>Get started</h2><a href="quickstart.html">Your first strategy</a><a href="install.html">Install &amp; update</a><a href="library.html">Strategy library</a><a href="help.html">Troubleshooting</a></div><div class="purple"><h2><svg aria-hidden="true" class="ico map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" />
+</svg>Map editor</h2><a href="maps.html" aria-current="page">Maps &amp; overlays</a><a href="drawing.html">Drawing &amp; routes</a><a href="editing.html">Selection &amp; layers</a><a href="workspace.html">Workspace &amp; controls</a></div><div class="red"><h2><svg aria-hidden="true" class="ico shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+</svg>Squad setup</h2><a href="squad.html">Operators &amp; lineups</a><a href="surfaces.html">Walls &amp; hatches</a><a href="gadgets.html">Gadgets &amp; utility</a><a href="attack.html">Attack planning</a></div><div class="mint"><h2><svg aria-hidden="true" class="ico users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg>Team play</h2><a href="sessions.html">Live sessions</a><a href="phases.html">Phases &amp; duties</a><a href="rehearsal.html">Practice &amp; present</a><a href="export.html">Export &amp; import</a></div></nav>
+ <article>
+ <div class="breadcrumb"><a href="./">Wiki</a><svg aria-hidden="true" class="ico chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" />
+</svg><span>Map editor</span></div>
+ <h1>Maps &amp; overlays</h1><p>Use one strategy to cover multiple sites on the same map. The floor buttons change your viewpoint. The site menu changes which setup you’re planning.</p>
+
+
+ <details class="local"><summary>On this page <svg aria-hidden="true" class="ico chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" />
+</svg></summary><nav aria-label="Sections"><a href="#choose-map">Choose a map and style</a><a href="#sites-floors">Plan across floors and sites</a><a href="#overlays">Read the overlays</a><a href="#callouts">Give the team familiar callouts</a><a href="#trainer">Practice with Callout trainer</a><a href="#map-review">Review a strategy after a map update</a></nav></details>
+ <section><h2 id="choose-map">Choose a map and style<a class="anchor" href="#choose-map" aria-label="Copy link to Choose a map and style" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Open <strong>Select a map</strong>. Enter a plan name or leave it blank to use the map and side. Pick <strong>Defense</strong> or <strong>Attack</strong>.</li>
+<li>Filter by <strong>Ranked</strong>, <strong>Arcade</strong> or <strong>All</strong>. Arcade includes every map outside FloorPlan’s Ranked pool, including House. Clear the search and choose All if a map is missing.</li>
+<li>Choose <strong>Dark</strong>, <strong>Light</strong>, <strong>Blueprint</strong> or <strong>Ubisoft</strong>. Select a map card to start. To compare styles later, use the swatches beside zoom or <strong>Layers</strong> → <strong>Map style</strong>. Changing the background leaves your placements in place.</li>
+</ol>
+<p>Version 0.0.40 includes 27 maps and 103 floor views. Close Quarter uses Team Deathmatch and has no bomb site selector options.</p></section>
+<section><h2 id="sites-floors">Plan across floors and sites<a class="anchor" href="#sites-floors" aria-label="Copy link to Plan across floors and sites" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Open <strong>No site selected</strong> in the header and choose a bomb pair. Your first choice takes on the setup you’ve already built. Later choices marked <strong>New</strong> give you a fresh setup. A count such as <strong>3/5</strong> shows filled squad slots for the current side.</p>
+<p>Each site keeps separate squads and phases for attack and defense. Return to a site to resume that setup. Use the floor buttons next to the map name to move between levels within it. <strong>B</strong> means basement and <strong>R</strong> means roof.</p>
+<aside><svg aria-hidden="true" class="ico lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg><div>On Clubhouse, choose <strong>2F · CCTV Room / Cash Room</strong>, mark the upper walls, then use <strong>1F</strong> to work on Garage. You’re spending from the same reinforcement supply across floors. Choosing Gym / Bedroom instead opens a different setup.</div></aside>
+<p>On a split site, look for both floor names. For example, Consulate’s Tellers marker is on 1F and Servers is in the basement. In a shared session, an editor who switches floors can use <strong>Session</strong> → <strong>Follow host</strong> to return to the host’s view.</p></section>
+<section><h2 id="overlays">Read the overlays<a class="anchor" href="#overlays" aria-label="Copy link to Read the overlays" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Open <strong>Overlays</strong> → <strong>Map references</strong>. Select an eye to show or hide that reference on your screen. Cameras and callouts start visible.</p>
+<ul>
+<li><strong>Bomb sites</strong> shows a gold A and a cyan B on their respective floors. <strong>Site boundaries</strong> adds dotted room outlines. Open the percentage beside it to adjust fill from 0% to 100%. Reset returns to 20%. These are estimated room edges. Confirm tight plant spots in the game.</li>
+<li><strong>Default cameras</strong> marks known camera positions. Choose <strong>Camera overview</strong> to see the whole set for this floor, including exterior cameras beyond the dashed editor frame. Positions are approximate.</li>
+<li><strong>Callouts</strong> shows room and location names. <strong>Room highlights</strong> shows areas your team has drawn.</li>
+<li><strong>Hatch directions</strong> uses blue up arrows for hatches overhead and yellow down arrows for hatches on your floor. Open hatches have chevrons inside the frame. Select an up marker to reinforce from below.</li>
+<li><strong>Destructible floors</strong> adds orange planks where soft flooring is recorded. Blank areas may be solid or unverified. Hatches are marked separately.</li>
+</ul>
+<p>Further down, use <strong>Vision cones</strong>, <strong>Movement arrows</strong> and <strong>Gadget ranges</strong> for individual placements. To hide a whole category just for yourself, use <strong>Layers</strong>. For a quick look at the bare map, use <strong>Hide overlays</strong> in the edit controls. Choose <strong>Show overlays</strong> before exporting if you want your markings in the image.</p><figure class="portrait">
+<a class="shot" href="shots/overlays.png" aria-label="Enlarge screenshot. Use the eyes to control individual map references and the percentage to adjust site shading."><img src="shots/overlays.png" width="483" height="1193" loading="lazy" alt="Use the eyes to control individual map references and the percentage to adjust site shading."><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></a>
+<figcaption>Use the eyes to control individual map references and the percentage to adjust site shading.</figcaption></figure></section>
+<section><h2 id="callouts">Give the team familiar callouts<a class="anchor" href="#callouts" aria-label="Copy link to Give the team familiar callouts" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><h3>Names for one strategy</h3>
+<p>Choose the pencil beside the site menu. Under <strong>Sites</strong>, give the whole pair a nickname or edit the A and B names individually. Under <strong>Callouts</strong>, change room names for the current floor. You can also open <strong>Overlays</strong> → <strong>Edit callouts</strong>. Choose <strong>Save names</strong> to apply the edits across the strategy’s phases.</p>
+<p>Clear a field or choose <strong>Reset</strong> beside it to remove a nickname. <strong>Reset floor callouts</strong> affects this floor. <strong>Reset all site names</strong> affects every site. Save the names to finish.</p>
+<h3>Labels for all your strategies on this map</h3>
+<p>While editing normally, choose Select and drag a callout away from a doorway. Right-click the label or press and hold it on touch to set a map nickname, size, rotation, text color and visibility. Choose <strong>Save label</strong>. These adjustments stay on this device.</p>
+<p>To recover a hidden label, open <strong>Overlays</strong> → <strong>Map labels</strong>, select its row, choose <strong>Show label</strong> and save. <strong>Reset label</strong> restores the original appearance and position. A strategy nickname takes priority over a map nickname. Clear it in Edit callouts if your preferred name isn’t showing.</p></section>
+<section><h2 id="trainer">Practice with Callout trainer<a class="anchor" href="#trainer" aria-label="Copy link to Practice with Callout trainer" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Go to the floor you want to learn. Open <strong>Overlays</strong> → <strong>Callout trainer</strong>.</li>
+<li>Choose <strong>Default</strong> for the original names or <strong>Custom</strong> for your current names. Custom skips labels you’ve hidden. You need at least two distinct answers on that floor.</li>
+<li>Identify the yellow target, choose a name and select <strong>Next</strong>. The trainer uses the original room location even when you’ve moved its text. Finish up to ten questions, check your score or choose <strong>Play again</strong>.</li>
+</ol></section>
+<section><h2 id="map-review">Review a strategy after a map update<a class="anchor" href="#map-review" aria-label="Copy link to Review a strategy after a map update" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p><strong>Map unreviewed</strong> means the strategy has no saved map revision. <strong>Map data changed</strong> means FloorPlan’s bundled map has changed since the saved revision. Open the notice, check the layout, site edges and placements on every relevant floor, then adjust the strategy as needed.</p>
+<p>Only the host can choose <strong>Mark map reviewed</strong>. This records the bundled version you checked. FloorPlan doesn’t detect live game changes or reposition your utility automatically.</p></section>
+
+ <nav class="pager" aria-label="Change guide"><a class="back" href="help.html"><svg aria-hidden="true" class="ico arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg><span><small>Previous</small>Troubleshooting</span></a><a class="next" href="drawing.html"><span><small>Next</small>Drawing &amp; routes</span><svg aria-hidden="true" class="ico arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a></nav>
+ </article>
+ <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#choose-map">Choose a map and style</a><a href="#sites-floors">Plan across floors and sites</a><a href="#overlays">Read the overlays</a><a href="#callouts">Give the team familiar callouts</a><a href="#trainer">Practice with Callout trainer</a><a href="#map-review">Review a strategy after a map update</a><a class="top" href="#main"><svg aria-hidden="true" class="ico arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</svg> Back to top</a></nav>
+</main>
+<footer><div>
+<span>R6 FloorPlan <b>·</b> Wiki for <a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/tag/v0.0.40">v0.0.40</a></span>
+<nav aria-label="Resources"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases">Release notes <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="https://github.com/DeepDaddyTTV/r6floorplandev">GitHub <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="assets/credits.txt">Credits</a></nav>
+<small>© 2026 DeepDaddyTTV. <a href="https://github.com/DeepDaddyTTV/r6floorplandev/blob/main/LICENSE">All rights reserved.</a> Independent community project. Rainbow Six Siege and related artwork belong to Ubisoft and their respective owners.</small>
+</div></footer>
+<dialog id="drawer" aria-label="Browse guides"><div class="dialogtop"><a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a><button class="square close" aria-label="Close guides"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div id="drawer-links"></div></dialog>
+<dialog id="finder" aria-label="Search the wiki">
+<div class="dialogtop"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><input type="search" id="query" placeholder="Search guides and controls" aria-label="Search guides and controls" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="square close" aria-label="Close search"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+<p id="result-label" role="status"></p><div id="results"></div>
+</dialog>
+<dialog id="photo" aria-label="Screenshot preview"><div class="dialogtop"><p></p><button class="square enlarge" aria-label="Toggle image zoom"><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg><svg aria-hidden="true" class="ico zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></button><button class="square close" aria-label="Close preview"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div class="pan"><img alt=""></div></dialog>
+<div role="status" id="status"></div></body></html>

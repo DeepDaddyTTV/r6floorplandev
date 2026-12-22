@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your first strategy · R6 FloorPlan Wiki</title>
+<meta name="description" content="Build a Clubhouse defense you can run through with a teammate. You’ll place Mute in Cash, protect the CCTV wall and show where to fall back if Garage opens.">
+<meta name="theme-color" content="#202125">
+<meta property="og:title" content="Your first strategy · R6 FloorPlan Wiki">
+<meta property="og:description" content="Build a Clubhouse defense you can run through with a teammate. You’ll place Mute in Cash, protect the CCTV wall and show where to fall back if Garage opens.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/crest.svg">
+<link rel="preload" href="assets/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<script>try{if(localStorage.getItem("floorplan-wiki-theme")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<link rel="stylesheet" href="wiki.css">
+<script src="wiki.js" defer></script>
+</head>
+<body class="article">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="mastinner">
+<button id="menu" class="square" aria-label="Browse guides" aria-haspopup="dialog"><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></button>
+<a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a>
+<button id="search" aria-haspopup="dialog" aria-label="Search the wiki"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><span>Search the wiki</span><kbd>Ctrl K</kbd></button>
+<button id="theme" class="square" title="Switch theme" aria-label="Switch theme"><svg aria-hidden="true" class="ico sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg><svg aria-hidden="true" class="ico moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg></button>
+<a class="download" href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/latest" aria-label="Download FloorPlan"><svg aria-hidden="true" class="ico download-icon" viewBox="0 0 24 24"><path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg><span>Download</span></a>
+</div></header>
+<main id="main" class="layout blue">
+ <nav class="chapters" aria-label="All guides"><a href="./" class="all"><svg aria-hidden="true" class="ico book-open" viewBox="0 0 24 24"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>Wiki home</a><div class="blue"><h2><svg aria-hidden="true" class="ico compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+</svg>Get started</h2><a href="quickstart.html" aria-current="page">Your first strategy</a><a href="install.html">Install &amp; update</a><a href="library.html">Strategy library</a><a href="help.html">Troubleshooting</a></div><div class="purple"><h2><svg aria-hidden="true" class="ico map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" />
+</svg>Map editor</h2><a href="maps.html">Maps &amp; overlays</a><a href="drawing.html">Drawing &amp; routes</a><a href="editing.html">Selection &amp; layers</a><a href="workspace.html">Workspace &amp; controls</a></div><div class="red"><h2><svg aria-hidden="true" class="ico shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+</svg>Squad setup</h2><a href="squad.html">Operators &amp; lineups</a><a href="surfaces.html">Walls &amp; hatches</a><a href="gadgets.html">Gadgets &amp; utility</a><a href="attack.html">Attack planning</a></div><div class="mint"><h2><svg aria-hidden="true" class="ico users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg>Team play</h2><a href="sessions.html">Live sessions</a><a href="phases.html">Phases &amp; duties</a><a href="rehearsal.html">Practice &amp; present</a><a href="export.html">Export &amp; import</a></div></nav>
+ <article>
+ <div class="breadcrumb"><a href="./">Wiki</a><svg aria-hidden="true" class="ico chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" />
+</svg><span>Get started</span></div>
+ <h1>Your first strategy</h1><p>Build a Clubhouse defense you can run through with a teammate. You’ll place Mute in Cash, protect the CCTV wall and show where to fall back if Garage opens.</p>
+
+ <details class="local"><summary>On this page <svg aria-hidden="true" class="ico chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" />
+</svg></summary><nav aria-label="Sections"><a href="#map">Open Clubhouse</a><a href="#squad">Place your first defender</a><a href="#wall">Protect the balcony wall</a><a href="#fallback">Give the squad a fallback</a><a href="#share">Save and run it together</a></nav></details>
+ <section><h2 id="map">Open Clubhouse<a class="anchor" href="#map" aria-label="Copy link to Open Clubhouse" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>From the desktop start screen, choose <strong>Select a map</strong>. Name the plan <strong>Cash hold</strong>.</li>
+<li>Choose <strong>Defense</strong> and <strong>Blueprint</strong>. Search for Clubhouse and select its card.</li>
+<li>Open <strong>No site selected</strong> at the top and choose <strong>2F · CCTV Room / Cash Room</strong>. Look for the gold A and cyan B on the map.</li>
+</ol><figure class="wide">
+<a class="shot" href="shots/select.png" aria-label="Enlarge screenshot. The map picker with Defense and Blueprint selected for Clubhouse."><img src="shots/select.png" width="1299" height="585" loading="lazy" alt="The map picker with Defense and Blueprint selected for Clubhouse."><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></a>
+<figcaption>The map picker with Defense and Blueprint selected for Clubhouse.</figcaption></figure></section>
+<section><h2 id="squad">Place your first defender<a class="anchor" href="#squad" aria-label="Copy link to Place your first defender" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Open <strong>Operators</strong> along the bottom, find Mute and press the <strong>+</strong> on his card. Add Valkyrie, Azami, Castle and Echo if you want to follow the full example.</li>
+<li>Collapse the shelf. Drag Mute’s badge from <strong>Squad</strong> into Cash. You can also select the badge, then click the floor.</li>
+<li>Drag the round handle on the cone toward Red Stairs. Drag a side handle to narrow the angle. Press <kbd>Esc</kbd> to finish.</li>
+</ol>
+<aside><svg aria-hidden="true" class="ico lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg><div>The plus adds someone to the lineup. Dragging their badge from the lineup decides where they stand. To clear just their position, select the badge on the map and use <a href="squad.html#remove-operator">the placement controls</a>.</div></aside></section>
+<section><h2 id="wall">Protect the balcony wall<a class="anchor" href="#wall" aria-label="Copy link to Protect the balcony wall" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Press <kbd>V</kbd> for <strong>Select and move</strong>. Click a soft panel between CCTV and Balcony, choose <strong>Reinforce</strong>, then repeat for the neighboring panel.</li>
+<li>Drag Mute’s <strong>Signal Disruptor</strong> from his card to the inside of that wall. Select the jammer to check its estimated range.</li>
+<li>Switch to <strong>1F</strong> to check Garage. The reinforcement counter should still read <strong>8 / 10 left</strong> if these are the only two panels you marked. Return to <strong>2F</strong>.</li>
+</ol>
+<p>The floor buttons move you around the same setup. Changing the site gives you a different lineup and set of placements. See <a href="maps.html#sites-floors">floors and sites</a> for the difference.</p><figure class="wide">
+<a class="shot" href="shots/hold.png" aria-label="Enlarge screenshot. Two reinforced panels on the balcony wall leave eight for the rest of the setup."><img src="shots/hold.png" width="2160" height="1350" loading="lazy" alt="Two reinforced panels on the balcony wall leave eight for the rest of the setup."><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></a>
+<figcaption>Two reinforced panels on the balcony wall leave eight for the rest of the setup.</figcaption></figure></section>
+<section><h2 id="fallback">Give the squad a fallback<a class="anchor" href="#fallback" aria-label="Copy link to Give the squad a fallback" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+<li>Open <strong>Phases</strong>. Choose <strong>Brief</strong> for Setup, then <strong>+ Add instruction</strong>. Leave <strong>Whole squad</strong> selected.</li>
+<li>Enter “Garage wall opens” under <strong>If</strong> and “Fall back to Cash” under <strong>Then</strong>. Choose <strong>Save brief</strong>.</li>
+<li>Use the <strong>+</strong> beside the current phase. Name the copy “Fall back” and choose <strong>Create phase</strong>. Move a defender into Cash in this new phase. Use the phase arrows to compare the two positions.</li>
+</ol></section>
+<section><h2 id="share">Save and run it together<a class="anchor" href="#share" aria-label="Copy link to Save and run it together" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Check for <strong>Saved locally</strong> at the bottom. Open <strong>Phases</strong> and choose <strong>Present strategy</strong> for a clean walkthrough. Use <kbd>←</kbd> and <kbd>→</kbd> to change phases and <kbd>Esc</kbd> to exit.</p>
+<ul>
+<li><strong>Live practice</strong> — Choose <strong>Invite</strong>, start a <a href="sessions.html#host">team session</a> and approve your teammate when they request access.</li>
+<li><strong>Discord reference</strong> — Use <strong>Export</strong> and choose <a href="export.html#images">Current floor · PNG</a>.</li>
+<li><strong>Try another hold</strong> — Open <strong>Strategies</strong> and choose <a href="library.html#variations">Duplicate</a> on Cash hold to keep the original.</li>
+</ul></section>
+
+ <nav class="pager" aria-label="Change guide"><a class="back" href="./"><svg aria-hidden="true" class="ico arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg><span><small>Previous</small>Wiki home</span></a><a class="next" href="install.html"><span><small>Next</small>Install &amp; update</span><svg aria-hidden="true" class="ico arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a></nav>
+ </article>
+ <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#map">Open Clubhouse</a><a href="#squad">Place your first defender</a><a href="#wall">Protect the balcony wall</a><a href="#fallback">Give the squad a fallback</a><a href="#share">Save and run it together</a><a class="top" href="#main"><svg aria-hidden="true" class="ico arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</svg> Back to top</a></nav>
+</main>
+<footer><div>
+<span>R6 FloorPlan <b>·</b> Wiki for <a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/tag/v0.0.40">v0.0.40</a></span>
+<nav aria-label="Resources"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases">Release notes <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="https://github.com/DeepDaddyTTV/r6floorplandev">GitHub <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="assets/credits.txt">Credits</a></nav>
+<small>© 2026 DeepDaddyTTV. <a href="https://github.com/DeepDaddyTTV/r6floorplandev/blob/main/LICENSE">All rights reserved.</a> Independent community project. Rainbow Six Siege and related artwork belong to Ubisoft and their respective owners.</small>
+</div></footer>
+<dialog id="drawer" aria-label="Browse guides"><div class="dialogtop"><a class="brand" href="./" aria-label="R6 FloorPlan Wiki home"><svg aria-hidden="true" viewBox="5 5 90 93"><path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/><path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/></svg><span>R6 FloorPlan</span><em>Wiki</em></a><button class="square close" aria-label="Close guides"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div id="drawer-links"></div></dialog>
+<dialog id="finder" aria-label="Search the wiki">
+<div class="dialogtop"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><input type="search" id="query" placeholder="Search guides and controls" aria-label="Search guides and controls" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="square close" aria-label="Close search"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+<p id="result-label" role="status"></p><div id="results"></div>
+</dialog>
+<dialog id="photo" aria-label="Screenshot preview"><div class="dialogtop"><p></p><button class="square enlarge" aria-label="Toggle image zoom"><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg><svg aria-hidden="true" class="ico zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></button><button class="square close" aria-label="Close preview"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div class="pan"><img alt=""></div></dialog>
+<div role="status" id="status"></div></body></html>
