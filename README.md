@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/latest"><b>Download for Windows or Mac</b></a></p>
 
-<p align="center"><a href="https://deepdaddyttv.github.io/r6floorplandev/"><b>Player wiki</b></a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/quickstart.html">Your first strategy</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/sessions.html#join">Join a session</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/workspace.html#shortcuts">Keyboard shortcuts</a></p>
+<p align="center"><a href="https://deepdaddyttv.github.io/r6floorplandev/"><b>Player wiki</b></a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/quickstart.html">Your first strategy</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/sessions.html#join">Join a session</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/workspace.html#shortcuts">Keyboard shortcuts</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/changelog.html">Changelog</a></p>
 
 ## Plan a round together
 
@@ -14,7 +14,8 @@ Choose a map, a side and a site. Place operators and their utility, draw routes 
 
 - **Build the setup.** Mark reinforcements, rotations, hatches and barricades. See how much utility each operator has left.
 - **Work with the team.** Host a room and share an invite link. Friends can join in a browser or the desktop app. The host approves each viewer or editor.
-- **Keep the plan.** Save locally, duplicate a variation, or export an image for Discord.
+- **Watch it play out.** Play a strategy to see everyone follow their routes, or import a Siege replay to build one from a round you played.
+- **Keep the plan.** Save locally, sort strategies into folders, or export the whole round as a PDF or images.
 
 ## Get started
 

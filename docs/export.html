@@ -47,7 +47,7 @@
   <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
 </svg>Wiki home</a><div class="blue"><h2><svg aria-hidden="true" class="ico compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
   <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
-</svg>Get started</h2><a href="quickstart.html">Your first strategy</a><a href="install.html">Install &amp; update</a><a href="library.html">Strategy library</a><a href="help.html">Troubleshooting</a></div><div class="purple"><h2><svg aria-hidden="true" class="ico map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+</svg>Get started</h2><a href="quickstart.html">Your first strategy</a><a href="install.html">Install &amp; update</a><a href="library.html">Strategy library</a><a href="help.html">Troubleshooting</a><a href="changelog.html">Changelog</a></div><div class="purple"><h2><svg aria-hidden="true" class="ico map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
   <path d="M15 5.764v15" />
   <path d="M9 3.236v15" />
 </svg>Map editor</h2><a href="maps.html">Maps &amp; overlays</a><a href="drawing.html">Drawing &amp; routes</a><a href="editing.html">Selection &amp; layers</a><a href="workspace.html">Workspace &amp; controls</a></div><div class="red"><h2><svg aria-hidden="true" class="ico shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
@@ -63,12 +63,14 @@
 
 
  <details class="local"><summary>On this page <svg aria-hidden="true" class="ico chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" />
-</svg></summary><nav aria-label="Sections"><a href="#formats">Choose a download</a><a href="#images">Prepare a clean map image</a><a href="#player-brief">Export a player brief</a><a href="#import">Open an editable file</a><a href="#file-help">If a file looks wrong</a></nav></details>
+</svg></summary><nav aria-label="Sections"><a href="#formats">Choose a download</a><a href="#whole-strategy">Export the whole strategy</a><a href="#images">Prepare a clean map image</a><a href="#player-brief">Export a player brief</a><a href="#import">Open an editable file</a><a href="#replays">Import a match replay</a><a href="#file-help">If a file looks wrong</a></nav></details>
  <section><h2 id="formats">Choose a download<a class="anchor" href="#formats" aria-label="Copy link to Choose a download" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
   <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
   <path d="m9 15 6-6" />
 </svg></a></h2><p>Open <strong>Export</strong> in the editor. On a phone, open the header menu first. If the button is disabled in a session, ask the host to enable <strong>Allow exports</strong> beside your name.</p>
 <ul>
+  <li><strong>All phases · PDF</strong> gives you a printable document of the whole round. See <a href="#whole-strategy">Export the whole strategy</a>.</li>
+  <li><strong>All phases · ZIP of images</strong> gives you the same maps as separate pictures.</li>
   <li><strong>Current floor · PNG</strong> gives you one image of the current floor in this phase. Use it for a quick setup reference.</li>
   <li><strong>All floors · ZIP</strong> gives you one PNG per floor in this phase. Extract the ZIP to view the images or send the whole pack for a vertical setup.</li>
   <li><strong>Editable strategy · .r6plan</strong> gives you the entire strategy, including all saved sites, both sides, every phase and every floor. Use it to transfer or back up a plan.</li>
@@ -77,12 +79,22 @@
   <path d="M9 18h6" />
   <path d="M10 22h4" />
 </svg><div>Check the contents before sharing an editable file. A player filter or hidden layer only affects what you see. The strategy file still contains the other setups, assignments and notes.</div></aside><figure class="wide">
-<a class="shot" href="shots/export.png" aria-label="Enlarge screenshot. Choose one image, a set of floor images or an editable plan."><img src="shots/export.png" width="765" height="561" loading="lazy" alt="Choose one image, a set of floor images or an editable plan."><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+<a class="shot" href="shots/export.png" aria-label="Enlarge screenshot. Export the whole strategy, one phase or an editable file."><img src="shots/export.png" width="765" height="921" loading="lazy" alt="Export the whole strategy, one phase or an editable file."><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
   <line x1="21" x2="16.65" y1="21" y2="16.65" />
   <line x1="11" x2="11" y1="8" y2="14" />
   <line x1="8" x2="14" y1="11" y2="11" />
 </svg></a>
-<figcaption>Choose one image, a set of floor images or an editable plan.</figcaption></figure></section>
+<figcaption>Export the whole strategy, one phase or an editable file.</figcaption></figure></section>
+<section><h2 id="whole-strategy">Export the whole strategy<a class="anchor" href="#whole-strategy" aria-label="Copy link to Export the whole strategy" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol>
+  <li>Choose the map style and turn on the layers you want in the images.</li>
+  <li>Open <strong>Export</strong>. Under <strong>Include</strong>, choose <strong>This site and side</strong> or <strong>Every site and side</strong>.</li>
+  <li>Leave <strong>Skip floors with nothing on them</strong> on for a shorter file.</li>
+  <li>Choose <strong>All phases · PDF</strong> or <strong>All phases · ZIP of images</strong>. Keep the window open until it finishes. <strong>Cancel</strong> stops it.</li>
+</ol>
+<p>The PDF opens with the lineup, notes, bans and phase timing, then shows each floor you used in every phase. Pinned screenshots are at the end. The ZIP sorts images into a folder for each phase and includes <strong>Overview.txt</strong>.</p></section>
 <section><h2 id="images">Prepare a clean map image<a class="anchor" href="#images" aria-label="Copy link to Prepare a clean map image" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
   <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
   <path d="m9 15 6-6" />
@@ -92,7 +104,7 @@
   <li>Choose the PNG or ZIP option. Keep the board on the same phase until the download finishes.</li>
 </ol>
 <p>Images use the full floor sheet at 4050 × 2700 pixels. Zooming into a corner on screen leaves the full sheet in the export. Editing handles, live cursors, temporary pings and the ruler stay out of the image.</p>
-<p>To share a sequence of images, repeat the export for each phase. Rename each download with its phase before moving on so you can tell the packs apart.</p></section>
+<p>To share every phase at once, <a href="#whole-strategy">export the whole strategy</a>.</p></section>
 <section><h2 id="player-brief">Export a player brief<a class="anchor" href="#player-brief" aria-label="Copy link to Export a player brief" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
   <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
   <path d="m9 15 6-6" />
@@ -117,14 +129,34 @@
   <li>Choose <strong>Import</strong> and select the original <strong>.r6plan</strong> file. FloorPlan also accepts a compatible strategy saved as JSON.</li>
   <li>The strategy opens as a new copy. Rename it if a plan with the same name already exists, then check the site, side and phase.</li>
 </ol>
-<p>The copy is independent of the sender’s library. Tags, priority and version history stay on the original device. During a live session, importing as host opens the new plan for the room.</p></section>
+<p>The copy is independent of the sender’s library. Tags, folders, results, priority and version history stay on the original device. During a live session, importing as host opens the new plan for the room.</p></section>
+<section><h2 id="replays">Import a match replay<a class="anchor" href="#replays" aria-label="Copy link to Import a match replay" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>Turn a round you played into a strategy. Siege saves replays as <strong>.rec</strong> files in its <strong>MatchReplay</strong> folder, with one folder per match and one file per round.</p>
+<ol>
+  <li>In the desktop app, open <strong>Strategies</strong>, choose <strong>Import</strong> and select one or more <strong>.rec</strong> files.</li>
+  <li>Pick the <strong>Round</strong> and which team to <strong>Open first</strong>. Choose how often to start a <strong>New phase</strong>, from 15 to 60 seconds.</li>
+  <li>Turn on <strong>Use player names</strong> if you want them in the squad. Leave <strong>Add the result to this strategy’s record</strong> on to count the round.</li>
+  <li>Choose <strong>Create strategy</strong>. Repeat for another round.</li>
+</ol>
+<p>FloorPlan fills in the lineups, the site when the replay names it, reinforcements and where everyone moved. A reinforcement without a matching wall appears as a note.</p>
+<ul>
+  <li><strong>Not included.</strong> Replays leave out drones, thrown gadgets and bullet holes. An operator swapped at the last second may show the first pick.</li>
+  <li><strong>Player positions.</strong> Available on Bank, Border, Chalet, Clubhouse, Coastline, Consulate, Fortress, House, Kafe Dostoyevsky, Kanal, Lair, Nighthaven Labs, Oregon, Skyscraper, Stadium Alpha, Theme Park and Villa.</li>
+  <li><strong>Lineup and site only.</strong> Calypso Casino, Emerald Plains, Favela, Hereford Base, Outback, Presidential Plane, Stadium Bravo and Yacht.</li>
+</ul>
+<aside><svg aria-hidden="true" class="ico lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg><div>The replay is read on your computer and is not uploaded. If you host the new strategy, guests see the finished board.</div></aside></section>
 <section><h2 id="file-help">If a file looks wrong<a class="anchor" href="#file-help" aria-label="Copy link to If a file looks wrong" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
   <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
   <path d="m9 15 6-6" />
 </svg></a></h2><ul>
   <li><strong>Only the base map appears.</strong> Turn overlays back on, choose <strong>Everyone</strong> and check layer visibility before exporting again.</li>
   <li><strong>A brief stopped exporting.</strong> Let any live edits finish. Return to the player summary, show overlays and retry.</li>
-  <li><strong>Import failed.</strong> Use a valid version 1 FloorPlan strategy up to 1.7 MB. PNGs, image ZIPs and player briefs cannot be imported as strategies. Ask the sender for <strong>Editable strategy · .r6plan</strong>.</li>
+  <li><strong>Import failed.</strong> Use a FloorPlan strategy file or a Siege <strong>.rec</strong> replay. A very large strategy may need fewer phases or screenshots. PNGs, image ZIPs and player briefs cannot be imported as strategies. Ask the sender for <strong>Editable strategy · .r6plan</strong>.</li>
 </ul></section>
 
  <nav class="pager" aria-label="Change guide"><a class="back" href="rehearsal.html"><svg aria-hidden="true" class="ico arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" />
@@ -133,12 +165,12 @@
   <path d="m12 5 7 7-7 7" />
 </svg></a></nav>
  </article>
- <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#formats">Choose a download</a><a href="#images">Prepare a clean map image</a><a href="#player-brief">Export a player brief</a><a href="#import">Open an editable file</a><a href="#file-help">If a file looks wrong</a><a class="top" href="#main"><svg aria-hidden="true" class="ico arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />
+ <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#formats">Choose a download</a><a href="#whole-strategy">Export the whole strategy</a><a href="#images">Prepare a clean map image</a><a href="#player-brief">Export a player brief</a><a href="#import">Open an editable file</a><a href="#replays">Import a match replay</a><a href="#file-help">If a file looks wrong</a><a class="top" href="#main"><svg aria-hidden="true" class="ico arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />
   <path d="M12 19V5" />
 </svg> Back to top</a></nav>
 </main>
 <footer><div>
-<span>R6 FloorPlan <b>·</b> Wiki for <a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/tag/v0.0.40">v0.0.40</a></span>
+<span>R6 FloorPlan <b>·</b> Wiki for <a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/tag/v0.0.41">v0.0.41</a></span>
 <nav aria-label="Resources"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases">Release notes <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
   <path d="M7 17 17 7" />
 </svg></a><a href="https://github.com/DeepDaddyTTV/r6floorplandev">GitHub <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />

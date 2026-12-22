@@ -61,7 +61,16 @@ const aliases = {
   "help#unable-to-open":
     "safari reload refresh invitation error cannot reconnect disconnect",
   "library#versions": "revert recover rollback version history restore backups",
-  "library#find": "open saved strategies folders filter by map pools",
+  "library#find": "open saved strategies filter by map pools",
+  "library#folders": "folder organize group collection",
+  "library#record": "win loss rate results stats score",
+  "export#replays": "rec replay import matchreplay demo recording",
+  "export#whole-strategy": "pdf print all phases document",
+  "phases#play": "animate animation playback play movement speed",
+  "drawing#screenshots": "image picture photo camera pin paste",
+  "squad#bans": "ban banned notes comments",
+  "squad#weapons": "gun loadout primary weapon",
+  "gadgets#gadget-routes": "drone path gadget path route",
   "surfaces#hatches":
     "reinforce from below overhead upstairs above open hatch hatch arrows",
   "surfaces#wall-options":
