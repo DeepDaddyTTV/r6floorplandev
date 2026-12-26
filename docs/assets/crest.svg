@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 144 144" role="img" aria-label="R6 FloorPlan">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 144 144" role="img" aria-label="StackStrats">
   <defs>
-    <linearGradient id="charcoal" x1="30%" y1="0%" x2="65%" y2="100%">
+    <linearGradient id="tile" x1="30%" y1="0%" x2="65%" y2="100%">
       <stop stop-color="#424449"/>
       <stop offset=".56" stop-color="#292b2f"/>
       <stop offset="1" stop-color="#191a1e"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="142" height="142" rx="33" fill="url(#charcoal)" stroke="#505257" stroke-width="1"/>
+  <rect x="1" y="1" width="142" height="142" rx="33" fill="url(#tile)" stroke="#505257" stroke-width="1"/>
   <g transform="translate(22,22)">
-    <path fill="#dc2630" d="M7 7H46V23H23V35H43V51H23V60L46 76V96L7 68Z"/>
-    <path fill="#003fc8" fill-rule="evenodd" d="M54 7H93V54L70 69V85L54 96ZM70 23V50L78 45V23Z"/>
+    <path fill="#ff7a2e" d="M50 2.64L9 21.5V38.64L48.5 56.81V41.81L24 30.54V29.6L50 17.64L91 36.5V21.5Z"/>
+    <path fill="#f2f6fc" d="M50 97.36L91 78.5V61.36L51.5 43.19V58.19L76 69.46V70.4L50 82.36L9 63.5V78.5Z"/>
   </g>
 </svg>

@@ -1,7 +1,7 @@
-R6 FloorPlan Wiki · Studio screenshots, icon and type credits
+StackStrats Wiki · Studio screenshots, icon and type credits
 Dark, Light and Blue artwork for nine maps by R6 Replay. Non-commercial use with the original logo retained. https://r6-replay.com/blueprints
 Official map reference images from Ubisoft. https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps
-FloorPlan drawings for the other 18 maps reference the bundled Ubisoft floor plans. Printed titles and keys use Barlow Condensed ExtraBold.
+StackStrats drawings for the other 18 maps reference the bundled Ubisoft floor plans. Printed titles and keys use Barlow Condensed ExtraBold.
 Callout and placement references include R6Calls. https://www.r6calls.com/
 Additional room names were compared with https://r6strats.com/ and https://mobaaura.com/r6s/maps/
 Site name references include replay listings at https://r6tv.online/finder and Kanal references at https://mobaaura.com/r6s/maps/kanal/
@@ -244,5 +244,5 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
-Copyright © 2026 DeepDaddyTTV. All rights reserved for original FloorPlan work.
+Copyright © 2026 DeepDaddyTTV. All rights reserved for original StackStrats work.
 Third-party rights and licenses remain with their respective owners.

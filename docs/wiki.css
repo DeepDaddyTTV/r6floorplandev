@@ -200,13 +200,27 @@ footer nav {
   line-height: 1;
 }
 .brand > svg {
-  width: 31px;
-  height: 33px;
+  width: 32px;
+  height: 32px;
 }
 .brand span {
   font: 800 25px/1 var(--display);
-  letter-spacing: 0.005em;
-  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+.crest-top {
+  fill: #ff7a2e;
+}
+.crest-bottom {
+  fill: #f2f6fc;
+}
+[data-theme="light"] .brand > svg {
+  background: linear-gradient(160deg, #ff8a3d, #ee5a17);
+  border-radius: 23%;
+  box-sizing: border-box;
+  padding: 4.5px;
+}
+[data-theme="light"] :is(.crest-top, .crest-bottom) {
+  fill: #17181b;
 }
 .brand em {
   border-left: 1px solid var(--stroke);
@@ -1391,6 +1405,10 @@ body:has(dialog[open]) {
   }
   .mastinner .brand svg {
     width: 20px;
+    height: 20px;
+  }
+  [data-theme="light"] .mastinner .brand svg {
+    padding: 3px;
   }
   .mastinner {
     gap: 0;

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 144 144" role="img" aria-label="StackStrats">
+  <defs>
+    <linearGradient id="tile" x1="30%" y1="0%" x2="65%" y2="100%">
+      <stop stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ee5a17"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="142" height="142" rx="33" fill="url(#tile)" stroke="#ff8a3d" stroke-width="1"/>
+  <g transform="translate(22,22)">
+    <path fill="#17181b" d="M50 2.64L9 21.5V38.64L48.5 56.81V41.81L24 30.54V29.6L50 17.64L91 36.5V21.5Z"/>
+    <path fill="#17181b" d="M50 97.36L91 78.5V61.36L51.5 43.19V58.19L76 69.46V70.4L50 82.36L9 63.5V78.5Z"/>
+  </g>
+</svg>
