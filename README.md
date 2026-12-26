@@ -4,9 +4,9 @@
 
 <p align="center">Build a Rainbow Six Siege strategy with your squad, one floor at a time.</p>
 
-<p align="center"><a href="https://github.com/DeepDaddyTTV/r6floorplandev/releases/latest"><b>Download for Windows or Mac</b></a></p>
+<p align="center"><a href="https://github.com/DeepDaddyTTV/StackStrats/releases/latest"><b>Download for Windows or Mac</b></a></p>
 
-<p align="center"><a href="https://deepdaddyttv.github.io/r6floorplandev/"><b>Player wiki</b></a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/quickstart.html">Your first strategy</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/sessions.html#join">Join a session</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/workspace.html#shortcuts">Keyboard shortcuts</a> · <a href="https://deepdaddyttv.github.io/r6floorplandev/changelog.html">Changelog</a></p>
+<p align="center"><a href="https://deepdaddyttv.github.io/StackStrats/"><b>Player wiki</b></a> · <a href="https://deepdaddyttv.github.io/StackStrats/quickstart.html">Your first strategy</a> · <a href="https://deepdaddyttv.github.io/StackStrats/sessions.html#join">Join a session</a> · <a href="https://deepdaddyttv.github.io/StackStrats/workspace.html#shortcuts">Keyboard shortcuts</a> · <a href="https://deepdaddyttv.github.io/StackStrats/changelog.html">Changelog</a></p>
 
 ## Plan a round together
 
